@@ -2,7 +2,7 @@
 # Move this to argocd-integrations repo when ArgoCd is configured for apps-prod cluster.
 image:
   repository: quay.io/wire/poll-app
-  tag: "sha-b0f6cce"
+  tag: "sha-9b15c5a"
 
 env:
   - name: DB_USER
